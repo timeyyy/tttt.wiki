@@ -23,11 +23,11 @@ tag_manager.change_style('solid') #underline
 tag_manager.change_style(('family',value))
 tag_manager.change_style(('size',value))
 
-#on save
-#xml_data = tag_manager.save_with_xml()
+on save
+xml_data = tag_manager.save_with_xml()
 	
-#on load
-#data = tag_manager.load_xml(xml_data)	#TBD CHANGE NAME TO LOAD NORMAL
+on load
+data = tag_manager.load_xml(xml_data)	
 
 
 
