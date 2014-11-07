@@ -1,6 +1,6 @@
 **Taking a few days to get documentation and code sorted, feel free to email me for questions**
 
-<img src="http://www.freeimageslive.com/galleries/workplace/office2/preview/coloring_pencils.jpg" alt="pencil icon" />
+<img src="http://www.freeimageslive.com/galleries/workplace/office2/preview/coloring_pencils.jpg" alt="pencil icon" width="30%", height="30%" />
 
 **Tk_text_xml is a Python3 tkinter text plugin to easily save and load multiple font styles.**
 
