@@ -1,5 +1,5 @@
 **Goals:**
-I need this for a program i am writing, i am pushing quite hard to get stage one. Stage two has a longer deadline but will be completed eventually.
+I need this for a program i am writing, i am pushing quite hard to get to stage one. Stage two has a longer deadline but will be completed eventually.
 
 **Stage One:**
 Fully functional saving of colours, bold, underline, italic, font styles and font sizes.
