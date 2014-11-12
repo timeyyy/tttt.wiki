@@ -6,7 +6,7 @@ Fully functional saving of colours, bold, underline, italic, font styles and fon
 support automatic indentation of buttons associated with those attributes
 
 **Stage Two:**
-Have the save data be 100% identical to open office standards, thus being able to
+Have the saved data be 100% identical to open office standards, thus being able to
 to convert common document formats into odt and open them.
 
 **Stage Three:**
