@@ -1,1 +1,0 @@
-There is well documented test code at the bottom of the tk_text_xml.py file which is run when you run the file as a script
