@@ -1,4 +1,4 @@
-<img src="http://i101.photobucket.com/albums/m58/timeyyy_da_man/coloring_pencils.jpg" alt="pencil icon" width="40%", height="40%" align="right" />
+<img src="http://i101.photobucket.com/albums/m58/timeyyy_da_man/coloring_pencils.jpg" alt="pencil icon" width="20%", height="20%" align="right" />
 tttt - tims tkinter text tags
 ===========
 
