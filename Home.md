@@ -5,8 +5,6 @@
 Welcome to the tttt wiki. Please choose your topic from the sidebar on the right.
 
 
-The plugin is not yet released as a pip or anything like that. (needs to be a little bit more stable)
-
 
 
 
