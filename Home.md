@@ -1,4 +1,4 @@
-<img src="http://s101.photobucket.com/user/timeyyy_da_man/media/coloring_pencils.jpg.html" alt="pencil icon" width="30%", height="30%" />
+<img src="http://i101.photobucket.com/albums/m58/timeyyy_da_man/coloring_pencils.jpg" alt="pencil icon" width="30%", height="30%" />
 
 **ttt is a Python3 tkinter text plugin - easily save and load multiple font styles.**
 
