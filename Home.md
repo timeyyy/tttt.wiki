@@ -2,7 +2,8 @@
 
 **ttt is a Python3 tkinter text plugin - easily save and load multiple font styles.**
 
-Welcome to the tttt wiki. Please choose your topic from the sidebar on the right.
+Welcome to the tttt wiki. 
+Please see the [Read Me](https://github.com/timeyyy/tttt/blob/master/README.md) for an overview of features, and usage. Otherwise please choose your topic from the sidebar on the right.
 
 
 
