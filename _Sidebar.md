@@ -1,8 +1,8 @@
 **Developer**
+
 *[[Demo Code]]*
 *[[Technical Workings]]*
-*[To Do & Issues](https://github.com/timeyyy/tttt/issues)
-**
+*[To Do & Issues](https://github.com/timeyyy/tttt/issues)*
 
 **About**
 
