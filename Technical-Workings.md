@@ -1,0 +1,1 @@
+Xml settings are based on the open source libre office.
